@@ -24,7 +24,7 @@
     "trust-compounding"
   ],
   "author": "J. DeVere Cooley",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "engines": {
     "node": ">=18.0.0"
   },
