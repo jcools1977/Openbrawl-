@@ -23,7 +23,7 @@
     "micro-commitments",
     "trust-compounding"
   ],
-  "author": "Openbrawl",
+  "author": "J. DeVere Cooley",
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
